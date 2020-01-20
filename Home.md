@@ -59,9 +59,9 @@
 
 ***
 
-## `more tables`
+## `more tables?`
 
-tables that could / should m aybe be added for more features
+Tables that could / should maybe be added for more features.
 
-• `likes table` – joining `user_id` with `post_id` <br/>
-• `follows table` – joining `user_id` with `blog_id` <br/>
+• `likes table` joining `user_id` with `post_id` <br/>
+• `follows table` joining `user_id` with `blog_id` <br/>
