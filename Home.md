@@ -15,6 +15,7 @@
 | `created_at`      | datetime  | not null                        |
 | `updated_at`      | datetime  | not null                        |
 
+• index on  `id, unique: true` <br/>
 • index on  `username, unique: true` <br/>
 • index on  `email, unique: true` <br/>
 • index on  `session_token, unique: true` <br/>
@@ -27,16 +28,16 @@
 |-------------------|-----------|---------------------------------|
 | `id`              | integer   | not null, indexed, primary key  |
 | `name`            | string    | not null, indexed, unique       |
-| `title`           | string    | not null, indexed, unique       |
+| `title`           | string    | not null                        |
 | `description`     | string    |                                 |
 | `banner_pic_url`  | string    |                                 |
-| `author_id`       | integer   | not null, foreign key           |
+| `author_id`       | integer   | not null, indexed, foreign key  |
 | `created_at`      | datetime  | not null                        |
 | `updated_at`      | datetime  | not null                        |
 
-• index on  `username, unique: true` <br/>
-• index on  `email, unique: true` <br/>
-• index on  `session_token, unique: true` <br/>
+• index on  `id, unique: true` <br/>
+• index on  `name, unique: true` <br/>
+• index on  `author_id` <br/>
 
 ***
 
@@ -45,13 +46,20 @@
 | Column Name       | Data Type | Details                         |
 |-------------------|-----------|---------------------------------|
 | `id`              | integer   | not null, indexed, primary key  |
-| `title`           | string    | not null, indexed, unique       |
+| `title`           | string    | not null, indexed               |
 | `text`            | string    |                                 |
 | `pic_url`         | string    |                                 |
 | `author_id`       | integer   | not null, indexed, foreign key  |
 | `created_at`      | datetime  | not null                        |
 | `updated_at`      | datetime  | not null                        |
 
-• index on  `username, unique: true` <br/>
-• index on  `email, unique: true` <br/>
-• index on  `session_token, unique: true` <br/>
+• index on  `id, unique: true` <br/>
+• index on  `title` <br/>
+• index on  `author_id` <br/>
+
+***
+
+## other possible tables for extra features
+
+• `likes` joining user_id with post_id (many to many)
+• `follows` joining user_id with blog_id (many to many)
