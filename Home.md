@@ -1,6 +1,7 @@
 # Database Schema
-|  teat | asdfasd  | asdfd  |   |   |
-|---|---|---|---|---|
-| sdfas  | sadfasdf  | asdfasdf  |   |   |
+
+| column name | data type | details |
+|---|---|---|
+| sdfas  | sadfasdf  | asdfasdf  |
 |   |   |   |   |   |
 |   |   |   |   |   |
