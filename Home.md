@@ -59,7 +59,7 @@
 
 ***
 
-## other possible tables for extra features
+## `extra feature tables`
 
-• `likes` joining user_id with post_id (many to many)
-• `follows` joining user_id with blog_id (many to many)
+• `likes` joining user_id with post_id (many to many) <br/>
+• `follows` joining user_id with blog_id (many to many) <br/>
