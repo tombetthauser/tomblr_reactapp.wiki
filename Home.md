@@ -6,7 +6,7 @@
 
 ***
 
-| Column Name       | Data Type | Details                     |
+| Column Name       | Data Type | details                     |
 |-------------------|-----------|-----------------------------|
 | `id`              | integer   | not null, primary key       |
 | `username`        | string    | not null, indexed, unique   |
