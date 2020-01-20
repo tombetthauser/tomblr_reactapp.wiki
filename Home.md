@@ -59,7 +59,9 @@
 
 ***
 
-## `extra feature tables`
+## `more tables`
 
-• `likes` joining user_id with post_id (many to many) <br/>
-• `follows` joining user_id with blog_id (many to many) <br/>
+tables that could / should m aybe be added for more features
+
+• `likes table` – joining `user_id` with `post_id` <br/>
+• `follows table` – joining `user_id` with `blog_id` <br/>
