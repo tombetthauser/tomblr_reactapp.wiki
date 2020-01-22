@@ -1,5 +1,4 @@
-
-{
+`{
   entities: {
     chirps: {
       1: {
@@ -54,7 +53,7 @@
     chirpForm: ["Chirp body cannot be blank"],
   },
   session: { currentUserId: 25 }
-}
+}`
 
 ***
 
