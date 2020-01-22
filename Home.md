@@ -72,8 +72,6 @@ Tables that could / should maybe be added for more features.
 
 # Sample State Shape
 
-***
-
 ```javascript
 {
   entities: {
