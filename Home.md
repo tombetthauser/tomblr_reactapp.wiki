@@ -69,7 +69,6 @@ Tables that could / should maybe be added for more features.
 • `follows table` joining `user_id` with `blog_id` <br/>
 
 ***
-***
 
 # Sample State Shape
 
