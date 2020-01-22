@@ -11,7 +11,7 @@
         id: 1,
         title: "My Cats",
         description: "Pictures and words about my hundreds and hundreds of cats."
-        bannerPicUrl: "https://pmcdeadline2.files.wordpress.com/2019/12/cats-2-1.jpg?w=681&h=383&crop=1",
+        bannerPicUrl: "https://pmcdeadline2.files.wordpress.com/2019/12/cats-2-1.jpg?w=681&h=383&crop=1](https://pmcdeadline2.files.wordpress.com/2019/12/cats-2-1.jpg?w=681&h=383&crop=1)",
         authorId: 7,
       },
       2: {
