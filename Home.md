@@ -1,9 +1,15 @@
-`{ <br>
+
+# Sample State Shape
+
+***
+
+```javascript
+{
   entities: {
-    chirps: {
+    blogs: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
+        title: "bluebirds like blueberries",
         authorId: 11,
       },
       2: {
@@ -30,7 +36,7 @@
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
     },
-    chirpLikes: {
+    posts: {
       10: {
         likerId: 11,
         chirpId: 1,
@@ -53,7 +59,8 @@
     chirpForm: ["Chirp body cannot be blank"],
   },
   session: { currentUserId: 25 }
-}`
+}
+```
 
 ***
 
