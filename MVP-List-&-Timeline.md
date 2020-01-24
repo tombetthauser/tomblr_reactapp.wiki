@@ -69,7 +69,7 @@ Below is a rough estimate of the timeline for building the MVP version of the pr
 
 2. Follows (Tue-Sun, 2 days) ––– Doesn't seem absolutely necessary with filterable feed?
 
-   Logged in users could `Follow / Unfollow` individual blogs or filter tags (subject, location etc.) <br>
+   Logged in users could `Follow / Unfollow` blogs or filter tags (subject, location etc.) <br>
    Logged in users could choose to `Hide / Display` follows on their blog pages
 
  <br>
