@@ -62,12 +62,17 @@ Below is a rough estimate of the timeline for building the MVP version of the pr
 
 ### absent features
 
-10. Likes (Tue-Sun, 2 days) ––– Cleaner UI without likes? / not super interested in the feature
+1. Blog Layouts (Tue-Sun, 2-6 days?) ––– Seems cool but also less interesting?
 
    Logged in users could `Like / Unlike` posts <br>
    Logged in users could choose to `Enable / Disable` likes on their blog posts
 
-11. Follows (Tue-Sun, 2 days) ––– Doesn't seem absolutely necessary with filterable feed?
+2. Follows (Tue-Sun, 2 days) ––– Doesn't seem absolutely necessary with filterable feed?
 
    Logged in users could `Follow / Unfollow` individual blogs or filter tags (subject, location etc.) <br>
    Logged in users could choose to `Hide / Display` follows on their blog pages
+
+ <br>
+ <br>
+
+note: numbers loop after 9 due to markdown formatting
