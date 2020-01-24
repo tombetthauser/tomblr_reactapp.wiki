@@ -62,7 +62,7 @@ Below is a rough estimate of the timeline for building the MVP version of the pr
 
 ### absent features
 
-1. Likes (Tue-Sun, 2-6 days?) ––– Not that interested in the feature / cleaner UI without?
+1. Likes (Tue-Sun, 2 days) ––– Not that interested in the feature / cleaner UI without?
 
    Logged in users could `Like / Unlike` posts <br>
    Logged in users could choose to `Enable / Disable` likes on their blog posts
