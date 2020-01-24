@@ -57,3 +57,17 @@ Below is a rough estimate of the timeline for building the MVP version of the pr
 
    Logged in users can choose a `Vertical Column Layout` for their blogs <br>
    Logged in users can choose a `Grid Layout` for their blogs
+
+***
+
+### absent features
+
+10. Likes (Tue-Sun, 2 days) ––– Cleaner UI without likes? / not super interested in the feature
+
+   Logged in users could `Like / Unlike` posts <br>
+   Logged in users could choose to `Enable / Disable` likes on their blog posts
+
+11. Follows (Tue-Sun, 2 days) ––– Doesn't seem absolutely necessary with filterable feed?
+
+   Logged in users could `Follow / Unfollow` individual blogs or filter tags (subject, location etc.) <br>
+   Logged in users could choose to `Hide / Display` follows on their blog pages
