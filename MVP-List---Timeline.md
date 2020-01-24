@@ -2,7 +2,7 @@
 
 Tomblr will be built as a pared-down Tumblr clone. Tumblr is a complete mess, but at it's core it is (or was) a platform that allows users to create personal blogs on which they can make and organize blog posts that primarily take the form of images paired with text. The social aspect of the application allows users to search blogs and blog posts as well as viewing a chronological feed of posts. 
 
-One of the most interesting aspects of the platform is the ability users have to directly edit the html of their blog pages and use custom domain names. The features associated with this functionality are definitely not within the scope of the MVP version of the project.
+One of the most interesting aspects of the platform is the ability users have to directly edit some of the `HTML/CSS` on their blog pages and use `Custom Domain Names`. Enabling custom domain names is something I have been extremely interested in learning about for a long time but is probably not within the scope of the MVP version of this project.
 
 Below is a rough estimate of the timeline for building the MVP version of the project augmented from a sample timeline.
 <br>
