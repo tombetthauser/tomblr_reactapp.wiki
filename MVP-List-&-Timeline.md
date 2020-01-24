@@ -73,6 +73,5 @@ Below is a rough estimate of the timeline for building the MVP version of the pr
    Logged in users could choose to `Hide / Display` follows on their blog pages
 
  <br>
- <br>
 
-note: numbers loop after 9 due to markdown formatting
+**note:** numbers loop after 9 due to markdown formatting
