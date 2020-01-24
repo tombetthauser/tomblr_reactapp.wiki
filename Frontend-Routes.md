@@ -6,7 +6,7 @@
       ... (Route-Specific Component)
       <Footer />
 ```
-## Frontend Routes (for Route-Specific Component)
+## Front End Routes
 
 ```
 "/"                      <Splash Page />
