@@ -46,6 +46,7 @@
 | `text`            | string    |                                 |
 | `pic_url`         | string    |                                 |
 | `blog_id`         | integer   | not null, indexed, foreign key  |
+| `cname_path`      | string    | (might be used for DNS reroute?)|
 | `created_at`      | datetime  | not null                        |
 | `updated_at`      | datetime  | not null                        |
 
