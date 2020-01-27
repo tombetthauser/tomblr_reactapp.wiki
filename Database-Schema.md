@@ -62,6 +62,6 @@ Tables that could / should maybe be added for more features.
 • `likes table` joining `user_id` with `post_id` <br/>
 • `follows table` joining `user_id` with `blog_id` <br/>
 
-`note:` could implement these but would rather attempt a CNAME / DNS reroute feature for blog pages
+`**NOTE:** could implement these but would rather attempt a CNAME / DNS reroute feature for blog pages`
 
 ***
