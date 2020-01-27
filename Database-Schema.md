@@ -45,7 +45,7 @@
 | `title`           | string    | not null, indexed               |
 | `text`            | string    |                                 |
 | `pic_url`         | string    |                                 |
-| `author_id`       | integer   | not null, indexed, foreign key  |
+| `blog_id`         | integer   | not null, indexed, foreign key  |
 | `created_at`      | datetime  | not null                        |
 | `updated_at`      | datetime  | not null                        |
 
